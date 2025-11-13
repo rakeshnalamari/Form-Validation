@@ -10,11 +10,11 @@ It ensures that users enter valid data before the form can be successfully submi
 
 ### ❌ Error Validation Example
 When invalid inputs are entered, error messages are shown below each field:
-![Form Validation Error](FormValidation.JPG)
+![Form Validation Error](FormValidation.png)
 
 ### ✅ Successful Submission
 Once all fields are valid, a success popup message is displayed:
-![Form Validation Success](FormValidationSubmit.JPG)
+![Form Validation Success](FormValidationSubmit.png)
 
 ---
 
